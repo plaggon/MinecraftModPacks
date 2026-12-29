@@ -1,0 +1,12 @@
+Delete-List:
+  ....jar
+  ....jar
+Add-List(aus update-pkg):
+  ....jar
+  ....jar
+
+//Kommentar: wenn bei einer mod ein Fehler ist oder so, schreibt man den buggy mod-namen einfach 
+unter delete-list, und den namen von der gefixten datei 
+(kann auch derselber sein) bei Add list rein rein
+
+//Noch ein Kommentar: Die Modnamen aus der Add - List haben dann außerdem noch downloadlinks dabei (oder ich mach es mit zip-dateien)
