@@ -103,7 +103,7 @@ Sable_Cleanup_0.4.0.jar | https://cdn.modrinth.com/data/wVnz7KNf/versions/jSPWQA
 sawmill-1.21-1.9.3-neoforge.jar | https://cdn.modrinth.com/data/WRaRZdTd/versions/XctMT753/sawmill-1.21-1.9.3-neoforge.jar
 Searchables-neoforge-1.21.1-1.0.2.jar | https://www.curseforge.com/minecraft/mc-mods/searchables/download/5831692
 sodium-neoforge-0.8.15+mc1.21.1.jar | https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar
-spaceaddon-1.0.0.jar | LOCAL .\localmods\spaceaddon-1.0.0.jar
+spaceaddon-1.0.0.jar | LOCAL
 spark-1.10.124-neoforge.jar | https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar
 SSRD-2.1.1-beta-1.21.1.jar | https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar
 starterkit-1.21.1-9.3.jar | https://cdn.modrinth.com/data/6L3ydNi8/versions/p8DPvKj0/starterkit-1.21.1-9.3.jar
@@ -118,3 +118,5 @@ waystones-neoforge-1.21.1-21.1.48.jar | https://cdn.modrinth.com/data/LOpKHB2A/v
 witherreincarnated-1.21.1-1.0.5.jar | https://cdn.modrinth.com/data/YDc8cRWF/versions/6d4I4VPO/witherreincarnated-1.21.1-1.0.5.jar
 wyrmroost-1.4.1.jar | https://cdn.modrinth.com/data/8dYAmpGw/versions/8cPyix5L/wyrmroost-1.4.1.jar
 YungsApi-1.21.1-NeoForge-5.1.9.jar | https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar
+modernfix-neoforge-5.29.2+mc1.21.1.jar | https://cdn.modrinth.com/data/nmDcB62a/versions/sKWZJdbL/modernfix-neoforge-5.29.2%2Bmc1.21.1.jar
+ferritecore-7.0.3-neoforge.jar | https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar
