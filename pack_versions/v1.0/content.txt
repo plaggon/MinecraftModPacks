@@ -119,3 +119,4 @@ wyrmroost-1.4.1.jar|https://cdn.modrinth.com/data/8dYAmpGw/versions/8cPyix5L/wyr
 YungsApi-1.21.1-NeoForge-5.1.9.jar|https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar
 modernfix-neoforge-5.29.2+mc1.21.1.jar|https://cdn.modrinth.com/data/nmDcB62a/versions/sKWZJdbL/modernfix-neoforge-5.29.2%2Bmc1.21.1.jar
 ferritecore-7.0.3-neoforge.jar|https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar
+dog-1.2.0-1.21.1-neoforge-hotfix2.jar|https://cdn.modrinth.com/data/xbaJsoWt/versions/7i4NHXUu/dog-1.2.0-1.21.1-neoforge-hotfix2.jar
