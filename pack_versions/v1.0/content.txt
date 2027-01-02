@@ -100,7 +100,7 @@ sable-neoforge-1.21.1-2.0.7.jar|https://cdn.modrinth.com/data/T9PomCSv/versions/
 sablejade-1.3.0.jar|https://cdn.modrinth.com/data/jCrJ4iGH/versions/cxUohR7A/sablejade-1.3.0.jar
 Sable_Cleanup_0.4.0.jar|https://cdn.modrinth.com/data/wVnz7KNf/versions/jSPWQAww/Sable_Cleanup_0.4.0.jar
 sawmill-1.21-1.9.3-neoforge.jar|https://cdn.modrinth.com/data/WRaRZdTd/versions/XctMT753/sawmill-1.21-1.9.3-neoforge.jar
-Searchables-neoforge-1.21.1-1.0.2.jar|MRPACK
+Searchables-neoforge-1.21.1-1.0.2.jar|https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar?mr_download_reason=standalone
 sodium-neoforge-0.8.15+mc1.21.1.jar|https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar
 spaceaddon-1.0.0.jar|MRPACK
 spark-1.10.124-neoforge.jar|https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar
