@@ -114,7 +114,7 @@ VanillaBackport-neoforge-1.21.1-1.2.2.jar|https://cdn.modrinth.com/data/6xwxDTgf
 voicechat-neoforge-1.21.1-2.6.22.jar|https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar
 VS-Sable-HoseConnectors-0.2.3-1.21.1.jar|https://cdn.modrinth.com/data/YaZEkFmd/versions/uVHnUc6g/VS-Sable-HoseConnectors-0.2.3-1.21.1.jar
 waystones-neoforge-1.21.1-21.1.48.jar|https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar
-witherreincarnated-1.21.1-1.0.5.jar|https://cdn.modrinth.com/data/YDc8cRWF/versions/6d4I4VPO/witherreincarnated-1.0.5.jar
+witherreincarnated-1.21.1-1.0.5.jar|https://cdn.modrinth.com/data/YDc8cRWF/versions/6d4I4VPO/witherreincarnated-1.21.1-1.0.5.jar?mr_download_reason=standalone
 wyrmroost-1.4.1.jar|https://cdn.modrinth.com/data/8dYAmpGw/versions/8cPyix5L/wyrmroost-1.4.1.jar
 YungsApi-1.21.1-NeoForge-5.1.9.jar|https://cdn.modrinth.com/data/Ua7DFN59/versions/2prKITKh/YungsApi-1.21.1-NeoForge-5.1.9.jar
 modernfix-neoforge-5.29.2+mc1.21.1.jar|https://cdn.modrinth.com/data/nmDcB62a/versions/sKWZJdbL/modernfix-neoforge-5.29.2%2Bmc1.21.1.jar
