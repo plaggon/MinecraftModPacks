@@ -102,7 +102,7 @@ Sable_Cleanup_0.4.0.jar|https://cdn.modrinth.com/data/wVnz7KNf/versions/jSPWQAww
 sawmill-1.21-1.9.3-neoforge.jar|https://cdn.modrinth.com/data/WRaRZdTd/versions/XctMT753/sawmill-1.21-1.9.3-neoforge.jar
 Searchables-neoforge-1.21.1-1.0.2.jar|MRPACK
 sodium-neoforge-0.8.15+mc1.21.1.jar|https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar
-spaceaddon-1.0.0.jar|LOCAL
+spaceaddon-1.0.0.jar|MRPACK
 spark-1.10.124-neoforge.jar|https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar
 SSRD-2.1.1-beta-1.21.1.jar|https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar
 starterkit-1.21.1-9.3.jar|https://cdn.modrinth.com/data/6L3ydNi8/versions/p8DPvKj0/starterkit-1.21.1-9.3.jar
